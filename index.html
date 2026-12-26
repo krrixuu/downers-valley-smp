@@ -659,6 +659,66 @@
       .admin-section-head { align-items:start;flex-direction:column; }
     }
 
+
+/* ===== DOWNERS VALLEY RED & BLUE THEME ===== */
+
+html {
+  background: #080D18;
+}
+
+body {
+  color: #8CCFFF !important;
+  background: linear-gradient(
+    180deg,
+    #080D18 0%,
+    #101B35 35%,
+    #25101F 65%,
+    #080D18 100%
+  );
+  background-size: 100% 300%;
+  background-attachment: fixed;
+  animation: redBlueScroll 1s linear both;
+  animation-timeline: scroll(root block);
+}
+
+/* Scroll ke saath background colours change */
+@keyframes redBlueScroll {
+  from { background-position: 50% 0%; }
+  to   { background-position: 50% 100%; }
+}
+
+/* Headings - Red */
+h1, h2, h3, h4, h5, h6 {
+  color: #FF303F !important;
+}
+
+/* Normal text - Ice Blue */
+p, li, label, small {
+  color: #8CCFFF !important;
+}
+
+/* Links - Royal Blue */
+a {
+  color: #5B9DFF;
+}
+
+/* Red and Blue buttons */
+button,
+.button {
+  color: #8CCFFF;
+  border-color: #5B9DFF;
+}
+
+/* Selection colour */
+::selection {
+  background: #FF303F;
+  color: #080D18;
+}
+
+
+    
+
+    
   </style>
 </head>
 
